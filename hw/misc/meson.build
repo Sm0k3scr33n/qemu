@@ -161,3 +161,12 @@ system_ss.add(when: 'CONFIG_SBSA_REF', if_true: files('sbsa_ec.c'))
 
 # HPPA devices
 system_ss.add(when: 'CONFIG_LASI', if_true: files('lasi.c'))
+
+# SGI Hardware devices
+system_ss.add(when: 'CONFIG_SGI', if_true: files(
+))
+
+# SGI Hardware devices
+system_ss.add(when: 'CONFIG_SGI', if_true: files(
+))
+system_ss.add(when: 'CONFIG_SGI_IP30', if_true: files('sgi_mc.c', 'sgi_hpc3.c', 'sgi_ioc2.c', 'sgi_ip30_sysctl.c'))

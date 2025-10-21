@@ -145,3 +145,8 @@ endif
 system_ss.add(when: 'CONFIG_OMAP', if_true: files('omap_lcdc.c'))
 
 modules += { 'hw-display': hw_display_modules }
+
+# SGI Graphics devices
+system_ss.add(when: 'CONFIG_SGI', if_true: files(
+))
+system_ss.add(when: 'CONFIG_SGI_IP30', if_true: files('sgi_graphics.c'))
